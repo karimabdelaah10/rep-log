@@ -118,11 +118,12 @@ X('s_calf', SIDE, 'a plain dark grey wall in front of him',
   ['standing facing the wall, both hands on the wall at shoulder height, one foot forward with a bent knee and the other leg stepped far back, straight',
    'leaning the hips forward toward the wall, back leg perfectly straight with the back heel pressed down flat on the floor'],
   ['back heel down', 'back knee straight'], ['back heel lifted'], 'back calf', )
-X('s_sa_rhomboid', 'elevated three-quarter view from behind and to his right', 'a vertical metal pole fixed from floor to ceiling in front of him',
-  ['standing facing the pole, his RIGHT hand gripping it at chest height with a straight arm',
-   'sitting the hips back into a half squat while keeping the right arm straight, the right shoulder blade starting to slide forward',
-   'hips back and the chest rotated away to the left, right arm straight and long, the right shoulder blade pulled wide around the rib cage, stretch felt between the shoulder blade and the spine'],
-  ['one arm straight on the pole', 'hips back', 'chest rotates away from the holding arm'], ['two hands on the pole', 'bent holding arm'], 'right rhomboid')
+X('s_sa_rhomboid', 'elevated three-quarter view from behind him and slightly to his right, the pole on the left of the image', 'a vertical metal pole fixed from floor to ceiling in front of him',
+  ['standing facing the pole, his LEFT hand gripping it at chest height with a straight arm, his right arm relaxed by his side',
+   'sitting the hips back into a half squat while keeping the left arm straight, the left shoulder blade starting to slide forward',
+   'hips back and the chest rotated away to the RIGHT, left arm straight and long, the LEFT shoulder blade pulled wide around the rib cage'],
+  ['only the LEFT hand on the pole', 'hips back', 'chest rotates away from the holding arm', 'the glow is on the LEFT side of the upper back, between the left shoulder blade and the spine'],
+  ['two hands on the pole', 'bent holding arm', 'glow on the right side'], 'LEFT rhomboid (between the left shoulder blade and the spine)')
 X('m_windmill', 'front view, camera at chest height', 'no equipment',
   ['standing with feet wide, arms straight out to the sides in a T',
    'hinged forward and rotated so the RIGHT hand touches the LEFT foot, left arm pointing straight up to the ceiling, both arms in one straight line',
