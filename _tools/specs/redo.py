@@ -224,3 +224,30 @@ X('cable_rev_fly', 'rear three-quarter view from behind him and slightly to one 
    'arms fully opened out to the sides in a T at shoulder height, slight elbow bend, shoulder blades squeezed together'],
   ['cables crossed at the start', 'arms open to a T at shoulder height', 'rear shoulders visible'],
   ['facing the cables pulling like a row', 'pulleys at the bottom', 'front fly motion'], 'rear shoulders and upper back')
+
+# ---- left/right exercises: 2 panels (start + one side) with a CENTERED symmetric camera;
+#      the other side is the horizontal mirror of panel 2 (valid because the camera is centered on the body axis)
+TOP = 'camera directly above him looking straight down (top-down view), centered on his body, his body lying horizontally across the image with his head on the LEFT and his feet on the RIGHT'
+M = {}
+def Y(i, view, equip, start, side, check, avoid, glow):
+    M[i] = dict(name=_name(i), view=view, equip=equip, frames=[start, side], check=check, avoid=avoid, glow=glow)
+Y('dead_bug', TOP, MAT,
+  'lying on his back, both arms pointing straight up at the ceiling (seen from above they are foreshortened above the shoulders), hips and knees bent 90 degrees with the shins parallel to the floor (tabletop legs)',
+  'his RIGHT arm lowered straight back overhead to just above the floor beside his head, while his LEFT leg is straightened out long just above the floor; his LEFT arm still points straight up and his RIGHT leg stays bent in tabletop',
+  ['opposite arm and leg extended', 'the other arm up and the other leg bent'], ['both arms down', 'both legs straight'], 'deep abdominals')
+Y('m_prone_irer', TOP, MAT,
+  'lying face down, both upper arms straight out to the sides at shoulder level, elbows bent 90 degrees, BOTH forearms resting on the mat pointing toward his head (goal-post / W arms)',
+  'upper arms still out at shoulder level; his LEFT forearm still points toward his head, while his RIGHT forearm has rotated around to point toward his feet, the right hand resting beside the right hip, palm up',
+  ['upper arms stay out at shoulder level', 'one forearm points to the head, the other to the hip'], ['arms straight overhead', 'lying on the back', 'both forearms the same'], 'shoulders (rotator cuff)')
+Y('m_stick_prone_tilt', TOP, MAT + ' and a long wooden dowel',
+  'lying face down holding the dowel horizontally with a wide overhand grip, arms reaching overhead in a Y, the dowel level and above his head',
+  'his RIGHT elbow pulled down and back toward his ribs so the right hand is beside his head at shoulder level, while his LEFT arm stays straight reaching overhead, so the dowel is tilted diagonally',
+  ['face down', 'one arm pulls, the other stays straight', 'dowel tilted diagonally'], ['both elbows pulling', 'dowel level in the second panel'], 'lats and mid back')
+Y('m_stick_prone_rot', 'camera low beyond the top of his head, centered, looking down along his body toward his feet', MAT + ' and a long wooden dowel',
+  'lying face down holding the dowel with a very wide grip, both arms straight overhead in a wide Y resting on the floor, dowel horizontal on the floor',
+  'his LEFT hand (right side of the image) stays on the floor holding its end of the dowel, while he rolls his chest open to the left side of the image and lifts his RIGHT hand with the other end of the dowel straight up so the dowel stands vertical; his eyes look up at the top hand',
+  ['one hand stays on the floor', 'dowel ends vertical', 'chest rotated open'], ['both hands lifted', 'lying on the back'], 'mid back (thoracic rotation)')
+Y('bicycle', 'camera centered beyond his feet, elevated, looking along his body toward his head', MAT,
+  'lying on his back in shorts, hands lightly behind his head, shoulders slightly lifted off the mat, both knees bent 90 degrees in the air (tabletop), knees together',
+  'his LEFT elbow (right side of the image) twisting across toward his RIGHT knee (left side of the image), which is pulled in toward his chest, while his LEFT leg (right side of the image) extends long and straight just above the floor',
+  ['opposite elbow to knee', 'one leg long, the other knee in', 'shorts'], ['no shorts', 'both legs bent in the second panel'], 'abdominals and obliques')
