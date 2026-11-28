@@ -1,0 +1,278 @@
+S = {}
+MAT = 'a thin dark grey mat'; DOW = 'a long light wooden dowel'; WALL = 'a plain dark grey wall'
+
+S['m_stick_er'] = dict(view='camera above him looking down from his feet', equip=DOW + ' and ' + MAT,
+  frames=['lying on his back, knees bent; the right elbow bent 90 degrees and pinned to his side with the right forearm pointing straight up, the right hand holding one end of the dowel; the left hand holding the other end across his body',
+          'the left hand has pushed the dowel so the right forearm rotated outward and now lies almost flat on the floor out to his right side, the right elbow still pinned to his side'],
+  check=['right elbow never leaves his side'], avoid=['the right arm straightening'], glow='front of the right shoulder',
+  a=['نام على ضهرك والكوع اليمين مثني 90 ولازق في جنبك، وامسك طرف العصاية باليمين والطرف التاني بالشمال.',
+     'ادفع بالإيد الشمال عشان الساعد اليمين يلف لبرّه ناحية الأرض، والكوع لازق في جنبك.',
+     'اثبت 5 ثواني وارجع. 10 لكل جنب.'],
+  e=['Lie on your back, right elbow bent 90° at your side, holding one end of the dowel in the right hand and the other in the left.',
+     'Push with the left hand so the right forearm rotates out toward the floor, elbow pinned to your side.',
+     'Hold 5 s and return. 10 reps per side.'], ta='', te='')
+
+S['m_stick_ext'] = dict(view='pure side profile view', equip=DOW + ' held HORIZONTALLY behind his back',
+  frames=['standing tall, arms straight down behind him, the horizontal dowel resting against the back of the thighs, palms facing back',
+          'standing tall, straight arms lifted far back and up so the horizontal dowel rises away from the body behind him, chest open, shoulder blades squeezed, torso still upright'],
+  check=['dowel horizontal', 'torso upright'], avoid=['leaning forward', 'dowel held in front'], glow='front of the shoulders and chest',
+  a=['امسك العصاية ورا ضهرك والكفوف لتحت والدراعين مفرودين.',
+     'ارفعها لورا بعيد عن جسمك وانت فاتح صدرك وضامم لوحي الكتف، من غير ما تميل لقدام.',
+     'اثبت ثانيتين ونزّل. 10 مرات.'],
+  e=['Hold the dowel behind your back, palms down, arms straight.',
+     'Lift it back away from your body while opening the chest and squeezing the shoulder blades, without leaning forward.',
+     'Hold 2 s and lower. 10 reps.'], ta='', te='')
+
+S['m_stick_ir'] = dict(view='view from directly behind', equip=DOW + ' held vertically behind his back',
+  frames=['right hand gripping the top of the dowel behind his head, left hand gripping the bottom low at the buttocks, dowel vertical against the back',
+          'the right hand pulled the dowel high up so the left hand slid up the back to between the shoulder blades, dowel still vertical'],
+  check=['dowel vertical and close to the back'], avoid=[], glow='front of the left shoulder',
+  a=['امسك العصاية واقفة ورا ضهرك: الإيد اليمين فوق ورا راسك، والشمال تحت عند الوسط.',
+     'اسحب العصاية لفوق بالإيد اللي فوق عشان الإيد اللي تحت تطلع على ضهرك.',
+     'اثبت 3 ثواني وارجع. 10 مرات وبعدين بدّل الإيدين.'],
+  e=['Hold the dowel vertically behind your back: right hand up behind the head, left hand low at the waist.',
+     'Pull the dowel up with the top hand so the bottom hand slides up your back.',
+     'Hold 3 s and return. 10 reps, then switch hands.'], ta='', te='')
+
+S['m_stick_oh_shrug'] = dict(view='front view', equip=DOW,
+  frames=['standing, dowel held overhead with a wide grip, arms straight, shoulders pressed far down so the neck looks long',
+          'shoulders shrugged high up to the ears, the dowel pushed clearly higher, arms straight'],
+  check=['arms straight', 'visible height difference'], avoid=['bending the elbows'], glow='upper traps',
+  a=['امسك العصاية فوق راسك بقبضة أوسع من الكتف والدراعين مفرودين.',
+     'ارفع كتافك لودانك وادفع العصاية لأعلى نقطة.',
+     'نزّل ببطء. 12 مرة.'],
+  e=['Hold the dowel overhead wider than shoulder-width, arms straight.',
+     'Shrug the shoulders up to your ears while pushing the dowel as high as possible.',
+     'Lower slowly. 12 reps.'], ta='', te='')
+
+S['m_stick_ohs'] = dict(view='pure side profile view', equip=DOW,
+  frames=['standing tall, feet shoulder-width, dowel held overhead with a wide grip and straight arms',
+          'at the bottom of a full deep squat: hips far below the knees, thighs resting on the calves, heels flat, chest up, the dowel still overhead with straight arms directly above the mid-foot'],
+  check=['hips far below the knees', 'dowel over the mid-foot'], avoid=['a half squat'], glow='hips, ankles and upper back',
+  a=['امسك العصاية فوق راسك بقبضة واسعة والدراعين مفرودين، والرجلين بعرض الكتف.',
+     'انزل أعمق سكوات تقدر عليه والعصاية فوق نص القدم والكعوب على الأرض والصدر لفوق.',
+     'اطلع ببطء. 8 مرات.'],
+  e=['Hold a dowel overhead with a wide grip, arms straight, feet shoulder-width.',
+     'Squat as deep as you can with the dowel over mid-foot, heels down, chest up.',
+     'Stand up slowly. 8 reps.'], ta='', te='')
+
+S['m_stick_passthrough'] = dict(view='pure side profile view', equip=DOW,
+  frames=['standing tall holding the dowel with a very wide grip in front of the hips, arms straight',
+          'the dowel carried over the head with straight arms and down behind the back to the buttocks, chest open'],
+  check=['arms straight the whole time'], avoid=['bending the elbows'], glow='shoulders and chest',
+  a=['امسك عصاية بقبضة واسعة قدام حوضك.',
+     'ارفعها فوق راسك وكمّل لحد ما تبقى ورا ضهرك والدراعين مفرودين.',
+     'رجّعها قدام. 10 مرات، وضيّق القبضة مع الوقت.'],
+  e=['Hold a stick with a wide grip in front of your hips.',
+     'Lift it overhead and keep going until it is behind your back, arms straight.',
+     'Bring it back to the front. 10 reps; narrow the grip over time.'], ta='', te='')
+
+S['m_stick_rot'] = dict(view='camera directly overhead looking down', equip=DOW + ' across his upper back',
+  frames=['standing with feet wider than shoulders, the dowel across the upper back held at both ends, shoulders and dowel square left-right in line with the hips',
+          'shoulders and dowel rotated about 70 degrees to his right so the dowel crosses the line of the hips at a big angle, hips and feet still pointing forward'],
+  check=['hips stay forward'], avoid=['hips turning with the shoulders'], glow='mid back and obliques',
+  a=['حط العصاية على ضهرك من فوق وامسك طرفيها، والرجلين أوسع من الكتف.',
+     'لف الجزء اللي فوق يمين لآخره والحوض باصص لقدام.',
+     'ارجع ولف شمال. 10 لكل جنب.'],
+  e=['Rest a dowel across your upper back holding both ends, feet wider than shoulders.',
+     'Rotate your upper body right as far as you can while the hips face forward.',
+     'Return and rotate left. 10 reps each side.'], ta='', te='')
+
+S['m_sun_salute'] = dict(view='pure side profile view', equip=MAT,
+  frames=['standing tall with arms reaching straight overhead', 'in a plank-to-cobra moment: hips down on the mat, arms straight, chest lifted (cobra)', 'downward dog: hips high, arms and legs straight, heels toward the floor, head between the arms'],
+  check=['three clear poses of the flow'], avoid=[], glow='whole back',
+  a=['اقف وارفع دراعيك فوق، وبعدين انحني لقدام والإيدين على الأرض.',
+     'ارجع برجليك لبلانك، انزل لكوبرا، وادفع لفوق لداون دوج.',
+     'امشي بإيديك لرجليك واطلع واقف. 5 جولات.'],
+  e=['Stand, reach overhead, then fold forward to the floor.',
+     'Step back to a plank, lower to cobra, then push up to down dog.',
+     'Walk your hands back and rise to standing. 5 rounds.'], ta='', te='')
+
+S['m_tendon_glides'] = dict(view='close front view of the right hand and forearm', equip='no equipment',
+  frames=['the right hand open with all fingers straight and spread', 'the right hand in a full tight fist'],
+  check=['clear hand shapes'], avoid=[], glow='right forearm',
+  a=['افتح صوابعك على آخرها.',
+     'اتنقل بالترتيب: قبضة الخطاف، القبضة الكاملة، القبضة المستقيمة (أطراف الصوابع على الكف)، وبعدين افتح.',
+     '5 جولات لكل إيد.'],
+  e=['Spread your fingers fully.',
+     'Move in order: hook fist, full fist, straight fist (fingertips to the palm), then open.',
+     '5 rounds per hand.'], ta='', te='')
+
+S['m_thoracic_bridge'] = dict(view='front three-quarter view', equip=MAT,
+  frames=['crab position: sitting with knees bent, feet flat, hands on the floor behind, hips just off the floor',
+          'the hips driven up high, the body rotated to the right, the left hand on the floor and the right arm reaching overhead toward the floor beyond the head'],
+  check=['hips high at the end'], avoid=[], glow='mid back and hip flexors',
+  a=['ابدأ في وضع الكراب (القعدة والإيدين ورا والركب مثنية).',
+     'ادفع حوضك لفوق ولف ومدّ الدراع التانية فوق راسك.',
+     'ارجع وبدّل. 5 لكل جنب.'],
+  e=['Start in a crab position with one hand down.',
+     'Drive your hips up, rotate and reach the other arm overhead.',
+     'Return and switch. 5 each side.'], ta='', te='')
+
+S['m_thread_needle'] = dict(view='front three-quarter view', equip=MAT,
+  frames=['on hands and knees, the right arm threaded under the body to the left, palm up, the right shoulder and the side of the head resting on the mat',
+          'on hands and knees, the right arm opened up to the ceiling, chest rotated to the right, eyes on the hand, hips over the knees'],
+  check=['hips stay over the knees'], avoid=[], glow='upper back',
+  a=['انزل على إيديك وركبك.',
+     'دخّل دراع تحت جسمك للناحية التانية لحد ما الكتف يلمس الأرض.',
+     'ارجع وافتح نفس الدراع لفوق ناحية السقف. 8 لكل جنب.'],
+  e=['Get on hands and knees.',
+     'Thread one arm under your body to the other side until the shoulder touches the floor.',
+     'Come back and open the same arm up to the ceiling. 8 reps each side.'], ta='', te='')
+
+S['m_tibialis_raise'] = dict(view='pure side profile view', equip=WALL,
+  frames=['standing with his back and buttocks leaning on the wall, feet one step in front, feet flat',
+          'same lean, the toes and fronts of the feet lifted high toward the shins, heels on the floor'],
+  check=['heels stay down'], avoid=[], glow='shins',
+  a=['اسند ضهرك على الحيطة والرجلين قدامك بخطوة.',
+     'ارفع صوابع رجليك ناحية الساق والكعوب على الأرض.',
+     'نزّل ببطء. 15 مرة.'],
+  e=['Lean your back on a wall, feet a step away.',
+     'Lift your toes toward your shins, heels down.',
+     'Lower slowly. 15 reps.'], ta='', te='')
+
+S['m_toe_squat'] = dict(view='pure side profile view', equip=MAT,
+  frames=['kneeling upright with the toes tucked under (soles vertical), hips above the knees',
+          'sitting back on the heels with the toes still tucked under, torso upright, hands on the thighs'],
+  check=['toes tucked under'], avoid=['feet flat'], glow='soles of the feet',
+  a=['اركع والصوابع مثنية تحتك.',
+     'اقعد على كعوبك بهدوء.',
+     'اثبت 30 ثانية واتنفس.'],
+  e=['Kneel with toes tucked under.',
+     'Sit back onto your heels gently.',
+     'Hold 30 seconds, breathing.'], ta='', te='')
+
+S['m_toe_yoga'] = dict(view='close front view of both feet', equip='no equipment',
+  frames=['both feet flat, only the big toes lifted while the other toes stay down', 'both feet flat, the big toes pressed down while the four small toes are lifted'],
+  check=['clear toe separation'], avoid=[], glow='feet',
+  a=['اقف أو اقعد والرجلين على الأرض.',
+     'ارفع الصباع الكبير بس والباقي على الأرض.',
+     'بعدين ارفع باقي الصوابع والكبير على الأرض. 10 مرات.'],
+  e=['Stand or sit with feet flat.',
+     'Lift only the big toe, others down.',
+     'Then lift the other toes with the big toe down. 10 reps.'], ta='', te='')
+
+S['m_torso_twist'] = dict(view='front view', equip='no equipment',
+  frames=['standing shoulder-width, torso rotated to the right with the arms swinging loosely around the body', 'torso rotated to the left with the arms swinging around the body'],
+  check=['feet stay planted'], avoid=[], glow='obliques',
+  a=['اقف والرجلين بعرض الكتف والدراعين مرتاحين.',
+     'لف جذعك يمين وشمال وسيب الدراعين يتمرجحوا.',
+     '20 مرة.'],
+  e=['Stand shoulder-width with relaxed arms.',
+     'Rotate your torso side to side, letting the arms swing.',
+     '20 reps.'], ta='', te='')
+
+S['m_ulnar_glide'] = dict(view='front view', equip='no equipment',
+  frames=['the right arm straight out to the side at shoulder height, palm facing forward', 'the right elbow bent and the palm turned to make a "mask" around the right eye (fingers around the eye, palm toward the ear), elbow pointing out to the side'],
+  check=['elbow stays at shoulder height'], avoid=[], glow='right arm',
+  a=['افرد دراعك للجنب والكف لقدام.',
+     'اثني الكوع وهات الكف ناحية ودنك واعمل بصوابعك "قناع" حوالين عينك.',
+     'افرد تاني. 10 مرات بنعومة.'],
+  e=['Extend your arm out to the side, palm forward.',
+     'Bend the elbow and bring the palm toward your ear, making a "mask" around the eye with your fingers.',
+     'Straighten again. 10 smooth reps.'], ta='', te='')
+
+S['m_wall_chin_tuck'] = dict(view='close pure side profile view of his upper body', equip=WALL + ' behind him',
+  frames=['standing with his back against the wall, the back of the head clearly AWAY from the wall (head poked forward, gap between head and wall)',
+          'chin tucked straight back so the back of the head presses against the wall, face level, eyes forward'],
+  check=['clear gap closes between head and wall'], avoid=['tilting the face up or down'], glow='front of the neck',
+  a=['اقف وضهرك وراسك على الحيطة والكعوب بعيد عنها شبر.',
+     'دخّل دقنك واضغط ورا راسك في الحيطة من غير ما تميل وشك.',
+     'اثبت 5 ثواني وسيب. 10 مرات.'],
+  e=['Stand with your back and head against a wall, heels a hand-span away.',
+     'Tuck your chin and press the back of your head into the wall without tilting your face.',
+     'Hold 5 s and release. 10 reps.'], ta='', te='')
+
+S['m_wrist_cars'] = dict(view='close front view of the right forearm and hand', equip='no equipment',
+  frames=['the left hand holding the right forearm, right fist bent back (wrist extended)', 'the right fist bent forward and down (wrist flexed), forearm still held'],
+  check=['forearm stays still'], avoid=[], glow='right wrist',
+  a=['اقفل إيدك وامسك الساعد بالإيد التانية.',
+     'لف الرسغ في دايرة بطيئة على آخر مداه.',
+     'اعكس. 6 لكل اتجاه لكل إيد.'],
+  e=['Make a fist and hold the forearm with the other hand.',
+     'Circle the wrist slowly through its full range.',
+     'Reverse. 6 each way per hand.'], ta='', te='')
+
+S['m_wrist_rocks'] = dict(view='pure side profile view', equip=MAT,
+  frames=['on hands and knees, fingers pointing forward, shoulders directly over the wrists', 'weight rocked forward so the shoulders are in front of the hands, palms flat'],
+  check=['palms flat'], avoid=[], glow='forearms',
+  a=['انزل على إيديك وركبك والصوابع لقدام.',
+     'ميل بوزنك لقدام فوق إيديك بهدوء.',
+     'ارجع؛ وبعدين لف الصوابع ناحية ركبك وكرر. 10 لكل وضع.'],
+  e=['Get on all fours with fingers forward.',
+     'Rock your weight forward over your hands gently.',
+     'Rock back; then turn the fingers toward your knees and repeat. 10 each.'], ta='', te='')
+
+S['s_bench_shoulder_ext'] = dict(view='pure side profile view', equip='a dark grey flat bench behind him',
+  frames=['sitting on the floor with the buttocks right against the bench, knees bent, hands behind him on the bench edge with fingers forward, arms straight',
+          'the hips lowered and slid a long way forward away from the bench so the straight arms stretch far behind him, chest open, shoulders back'],
+  check=['big forward slide of the hips'], avoid=['shrugging'], glow='front of the shoulders and chest',
+  a=['اقعد على الأرض قدام البنش وحط إيديك وراك على طرفه والصوابع لقدام.',
+     'نزّل حوضك وزحلقه لقدام لحد ما تحس بشد قدام الكتف والصدر.',
+     'الصدر مفتوح والكتاف لورا. اثبت 30 ثانية.'],
+  e=['Sit on the floor in front of a bench with your hands behind you on its edge, fingers forward.',
+     'Lower your hips and slide them forward until you feel the front of the shoulders and chest.',
+     'Keep the chest open and shoulders back. Hold 30 s.'], ta='', te='')
+
+S['s_clasp_behind'] = dict(view='pure side profile view', equip='no equipment',
+  frames=['standing tall, hands clasped behind the back, arms relaxed', 'arms straightened and lifted back and up away from the body, chest open, torso upright'],
+  check=['torso upright'], avoid=['bending forward'], glow='chest and front of the shoulders',
+  a=['اقف وشبّك إيديك ورا ضهرك.',
+     'افرد الدراعين وارفعهم لورا ولفوق وافتح صدرك.',
+     'اثبت 30 ثانية.'],
+  e=['Stand and clasp your hands behind your back.',
+     'Straighten the arms and lift them back and up, opening the chest.',
+     'Hold 30 s.'], ta='', te='')
+
+S['s_corner'] = dict(view='pure side profile view', equip='a room corner made of two plain dark grey walls',
+  frames=['facing the corner, both forearms on the two walls with the elbows at shoulder height', 'body leaned forward into the corner so the chest moves past the elbows, forearms still on the walls'],
+  check=['elbows at shoulder height'], avoid=[], glow='chest',
+  a=['اقف قصاد ركنة وحط ساعديك على الحيطتين والكوع في مستوى الكتف.',
+     'ميل بجسمك لقدام جوه الركنة.',
+     'اثبت 30 ثانية.'],
+  e=['Face a corner with forearms on both walls, elbows at shoulder height.',
+     'Lean your body forward into the corner.',
+     'Hold 30 s.'], ta='', te='')
+
+S['s_crescent_lunge'] = dict(view='pure side profile view', equip='no equipment',
+  frames=['standing tall, feet together, arms by his sides',
+          'crescent lunge: right foot forward with the right knee bent 90 degrees over the heel, left leg straight behind with the heel lifted and the knee off the floor, both arms straight up beside the ears, torso upright'],
+  check=['back knee off the floor', 'front knee over the ankle'], avoid=['back knee on the floor'], glow='front of the left hip',
+  a=['خد خطوة كبيرة لقدام برجلك اليمين: الركبة مثنية 90 وفوق الكعب، والرجل الشمال مفرودة لورا والكعب مرفوع والركبة مش لامسة الأرض.',
+     'ارفع دراعيك مفرودين لفوق جنب ودانك، ونزّل الحوض سنة لقدام ولتحت وانت شادد المؤخرة الشمال، والجذع عمودي.',
+     'اثبت 30 ثانية وانت بتتنفس، وبعدين بدّل الرجلين.'],
+  e=['Take a long step forward with your right foot: knee bent 90° over the heel, left leg straight behind, heel lifted, knee off the floor.',
+     'Reach both arms straight up beside your ears and sink the hips slightly forward and down while squeezing the left glute; torso tall.',
+     'Hold 30 s breathing, then switch legs.'], ta='الركبة الأمامية ما تتعداش صوابع الرجل، والضهر ما يتقوسش.', te='Front knee stays over the ankle; don\'t arch the lower back.')
+
+S['s_doorway_overhead'] = dict(view='pure side profile view', equip='a plain dark grey door frame',
+  frames=['standing upright inside the doorway, both hands gripping the top of the frame above his head',
+          'one long step forward so his whole chest is well past the doorway and the body leans forward, arms straight and pulled far back behind him, hands still on the frame'],
+  check=['chest well through the doorway'], avoid=['arching the lower back'], glow='chest and lats',
+  a=['اقف في باب وامسك الحلق بإيديك الاتنين فوق راسك.',
+     'خد خطوة لقدام وسيب صدرك يعدّي من الباب والدراعين مفرودين لورا ولفوق.',
+     'اثبت 30 ثانية واتنفس.'],
+  e=['Stand in a doorway and grip the frame with both hands above your head.',
+     'Step forward and let your chest pass through, arms straight back and up.',
+     'Hold 30 s and breathe.'], ta='الضلوع لتحت؛ ما تقوسش أسفل ضهرك.', te='Ribs down; don\'t arch the lower back.')
+
+S['s_doorway_rear'] = dict(view='camera above and behind him at an angle', equip='a plain dark grey door frame on his LEFT',
+  frames=['standing beside the frame, arms relaxed', 'the right arm reaching ACROSS in front of his chest to grip the frame on his left at shoulder height, then the body turned away to the right so the back of the right shoulder stretches, shoulder down'],
+  check=['the arm crosses in front of the chest'], avoid=['the arm reaching straight out to the side'], glow='back of the right shoulder',
+  a=['امسك حلق الباب بإيدك اليمين في مستوى الكتف والدراع معدّي قدام صدرك.',
+     'لف جسمك للناحية التانية بعيد عن الباب لحد ما تحس بشد ورا الكتف.',
+     'خلي الكتف لتحت. اثبت 30 ثانية وبدّل.'],
+  e=['Hold a door frame with your right hand at shoulder height, arm across your chest.',
+     'Rotate your body away from the frame until you feel the back of the shoulder.',
+     'Keep the shoulder down. Hold 30 s, then switch.'], ta='', te='')
+
+S['s_elevated_ham'] = dict(view='pure side profile view', equip='a low dark grey step box',
+  frames=['standing tall with the right heel resting on the box, right leg straight, toes up, hands on the hips',
+          'hinged forward from the hips with a flat back over the straight right leg, hands reaching toward the right shin'],
+  check=['flat back', 'raised leg straight'], avoid=['rounding the back'], glow='right hamstrings',
+  a=['حط كعبك على سلمة أو كرسي والرجل مفرودة.',
+     'انحني لقدام من الحوض بضهر مفرود.',
+     '30 ثانية لكل رجل.'],
+  e=['Rest your heel on a step or chair, leg straight.',
+     'Hinge forward with a flat back.',
+     '30 s each leg.'], ta='', te='')

@@ -16,3 +16,13 @@ Rules learned with Karim:
 - Left/right moves need a centered symmetric camera. Show one side, and make the other side a mirror of it: horizontal mirror for a camera at the head or feet, vertical flip for a top-down view with the body horizontal. Re-align the mirrored frame on the mat.
 - Review every frame together in order, against the spec and Karim's note, before staging.
 - The app resets a review when the first frame path changes (imgReviewOf compares src[0]).
+
+## Daily image round (scheduled task, runs every morning)
+1. If `/home/claude/rep-log` is missing, clone `https://github.com/karimabdelaah10/rep-log` first. Everything needed is in `_tools/`.
+2. `python3 _tools/queue.py next 10`. Karim's rejected images come first (add them from a new app export with `queue.py rejects <export.json>`), then exercises with a spec but no photo, and repeat offenders last.
+3. For each id, `python3 _tools/prompt.py any <id>` gives the stacked-panel prompt. Call Figma `generate_image` (gpt-image-2.5-flare, 1024x1536, file hg3dtckZzjCHpYkoBLpzRu), then `_tools/dl.sh <id> <url>` (run inside a work dir that has a png/ folder) and `fig_split.py png/<id>.png <id> <n_frames> frames`.
+4. Review all frames together against the spec's check/avoid. If they are good, run `queue.py done <id>`; if not, run `queue.py tried <id>` (two failures park the id).
+   - Left/right exercises: use the centered-camera plus mirror method above.
+5. `stage.py frames <ids…>`, then `MSG="Daily images <date>: …" release.sh` (this also commits state.json).
+6. About 10 Figma calls per round. Stop early if Figma refuses for credits.
+7. Report to Karim in Arabic: the version plus the accepted exercise names only.
